@@ -153,47 +153,43 @@ Configured CloudWatch alarms for:
 
 Integrated Amazon SNS and confirmed the email subscription for infrastructure notifications.
 
+
 ## 📸 Project Implementation Screenshots
 
 ### EC2 Instances
-
-![EC2](screenshots/01-ec2-instances.png)
+![EC2](screenshots/screenshots/01-ec2-instances.png)
 
 ### Launch Template
-
-![Launch Template](screenshots/02-launch-template.png)
+![Launch Template](screenshots/screenshots/02-launch-template.png)
 
 ### Security Groups
-
-![Security Groups](screenshots/03-security-groups.png)
+![Security Groups](screenshots/screenshots/03-security-groups.png)
 
 ### Application Load Balancer
-
-![ALB](screenshots/04-application-load-balancer.png)
+![ALB](screenshots/screenshots/04-application-load-balancer.png)
 
 ### Target Group Health
-
-![Target Group](screenshots/05-target-group-health.png)
+![Target Group](screenshots/screenshots/05-target-group-health.png)
 
 ### Auto Scaling Group
+![ASG](screenshots/screenshots/06-auto-scaling-group.png)
 
-![ASG](screenshots/06-auto-scaling-group.png)
+### RDS MySQL
+![RDS](screenshots/screenshots/07-rds-mysql.png)
 
-### Amazon RDS MySQL
-
-![RDS](screenshots/07-rds-mysql.png)
-
-### Amazon SNS
-
-![SNS](screenshots/08-sns-subscription.png)
+### SNS Email Subscription
+![SNS](screenshots/screenshots/08-sns-subscription.png)
 
 ### CloudWatch Alarms
+![CloudWatch](screenshots/screenshots/09-cloudwatch-alarms.png)
 
-![CloudWatch](screenshots/09-cloudwatch-alarms.png)
+### Website Output
+![Website](screenshots/screenshots/10-website-output.png)
 
 ### Route 53 Hosted Zone
+![Route 53](screenshots/screenshots/11-route53-hosted-zone.png)
 
-![Route 53](screenshots/11-route53-hosted-zone.png)
+
 
 ## 🎯 Final Application Output
 
